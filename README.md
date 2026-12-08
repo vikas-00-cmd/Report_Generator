@@ -2,6 +2,10 @@
 
 A Streamlit web application for exploring energy-consumption datasets with deterministic linear regression. Select numeric features and targets, inspect performance and relationships, then download a text report and prediction charts.
 
+## Live application
+
+Try the deployed app: [aireportgenereator.streamlit.app](https://aireportgenereator.streamlit.app/)
+
 ## Features
 
 - Use the bundled Spanish electricity-generation sample dataset or upload your own CSV.
@@ -47,7 +51,7 @@ Streamlit will print a local URL, normally `http://localhost:8501`.
 2. Sign in to [Streamlit Community Cloud](https://share.streamlit.io/) with GitHub.
 3. Select **Create app**, choose `vikas-00-cmd/Report_Generator`, branch `main`, and set the main file path to `app.py`.
 4. Select **Deploy**. Community Cloud will install the dependencies from `requirements.txt` and start the application.
-5. Use the generated app URL to share the report generator. Future pushes to the selected branch redeploy the app automatically.
+5. The current public deployment is available at [aireportgenereator.streamlit.app](https://aireportgenereator.streamlit.app/). Future pushes to the selected branch redeploy the app automatically.
 
 No secrets or external services are required.
 
