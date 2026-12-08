@@ -764,4 +764,7 @@ if sys.platform == "win32":
         print(f"Could not open File Explorer: {e}")
 else:
     print("File Explorer opening is only supported on Windows in this script.")
+<<<<<<< HEAD:energy_report_final_2.py
 
+=======
+>>>>>>> 59e6e3ef0a82ddf1836ef4eef6f2ad47f9ee2ce8:energy_report_final_1.py
